@@ -78,7 +78,7 @@ function AdminPage() {
   );
 }
 
-function Shell({ children, onSignOut, email }: { children: ReactNode; onSignOut: () => void; email?: string }) {
+function Shell({ children, onSignOut, email }: { children: ReactNode; onSignOut: () => void; email?: string | undefined }) {
   return (
     <div className="min-h-screen bg-background font-sans text-glow">
       <header className="mx-auto flex max-w-4xl items-center justify-between px-5 pt-6">
