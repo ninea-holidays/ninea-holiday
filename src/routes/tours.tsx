@@ -2,8 +2,8 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 
 import { Ambience, SiteFooter, SiteHeader } from "@/components/site-chrome";
-import { site } from "@/lib/site";
-import { tours } from "@/lib/tours";
+import { useSite } from "@/lib/site-content";
+import { useTours } from "@/lib/site-content";
 
 export const Route = createFileRoute("/tours")({
   component: ToursPage,
@@ -32,6 +32,8 @@ const fieldClass =
 const labelClass = "block text-[10px] uppercase tracking-[0.2em] text-mist";
 
 function ToursPage() {
+  const site = useSite();
+  const tours = useTours();
   const [selected, setSelected] = useState(tours[0]!.slug);
   const [sent, setSent] = useState(false);
 

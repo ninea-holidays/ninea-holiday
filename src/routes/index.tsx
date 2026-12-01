@@ -1,8 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 
 import { Ambience, SiteFooter, SiteHeader } from "@/components/site-chrome";
-import { site } from "@/lib/site";
-import { tours } from "@/lib/tours";
+import { useSite } from "@/lib/site-content";
+import { useGallery, useTours } from "@/lib/site-content";
 import heroZanzibar from "@/assets/hero-zanzibar.jpg";
 import igDhow from "@/assets/ig-dhow.jpg";
 import igBeach from "@/assets/ig-beach.jpg";
@@ -40,6 +40,9 @@ const instagramTiles = [
 ];
 
 function Index() {
+  const site = useSite();
+  const tours = useTours();
+  const gallery = useGallery();
   return (
     <div className="relative min-h-screen overflow-x-hidden bg-background font-sans text-glow">
       <Ambience />
@@ -119,9 +122,10 @@ function Index() {
                 alt: "Guest swimming beside sea turtles in a clear turquoise lagoon",
                 caption: "Lagoon swim, Kichangani",
               },
+              ...gallery.map((p) => ({ image: p.image_url, alt: p.caption || "Ninea Holidays tour moment", caption: p.caption })),
             ].map((moment) => (
               <figure
-                key={moment.caption}
+                key={moment.image}
                 className="relative overflow-hidden rounded-2xl outline-1 -outline-offset-1 outline-hairline"
               >
                 <img

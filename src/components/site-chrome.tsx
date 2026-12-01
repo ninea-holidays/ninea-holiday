@@ -1,6 +1,6 @@
 import { Link } from "@tanstack/react-router";
 
-import { site } from "@/lib/site";
+import { useSite } from "@/lib/site-content";
 
 export function Ambience() {
   return (
@@ -56,6 +56,7 @@ export function SiteHeader() {
 }
 
 export function SiteFooter() {
+  const site = useSite();
   return (
     <footer id="connect" className="mt-12 border-t border-hairline pt-6 sm:mt-16">
       <div className="flex flex-wrap items-center justify-between gap-3">
@@ -90,7 +91,10 @@ export function SiteFooter() {
         </a>
       </div>
       <p className="mt-5 pb-8 text-[10px] text-mist/60">
-        © {new Date().getFullYear()} {site.name} · Travelled slowly, composed by hand.
+        © {new Date().getFullYear()} {site.name} · Travelled slowly, composed by hand. ·{" "}
+        <Link to="/admin" className="hover:text-glow">
+          Admin
+        </Link>
       </p>
     </footer>
   );

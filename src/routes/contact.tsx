@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useState } from "react";
 
 import { Ambience, SiteFooter, SiteHeader } from "@/components/site-chrome";
-import { site } from "@/lib/site";
+import { useSite } from "@/lib/site-content";
 
 export const Route = createFileRoute("/contact")({
   component: ContactPage,
@@ -30,6 +30,7 @@ const fieldClass =
 const labelClass = "block text-[10px] uppercase tracking-[0.2em] text-mist";
 
 function ContactPage() {
+  const site = useSite();
   const [sent, setSent] = useState(false);
 
   function handleSubmit(event: React.FormEvent<HTMLFormElement>) {
