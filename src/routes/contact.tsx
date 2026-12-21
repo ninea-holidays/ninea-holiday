@@ -12,7 +12,7 @@ export const Route = createFileRoute("/contact")({
       {
         name: "description",
         content:
-          "Talk to Ninea Holidays in Zanzibar — WhatsApp +255 753 242 884, nineaholidays@gmail.com, or send a message from this page.",
+          "Talk to Ninea Holidays in Zanzibar — WhatsApp 0747 539 733, nineaholidays@gmail.com, or send a message from this page.",
       },
       { property: "og:title", content: "Contact Ninea Holidays — Zanzibar" },
       {

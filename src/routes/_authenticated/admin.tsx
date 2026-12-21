@@ -121,8 +121,8 @@ function ContactSettings() {
   }
 
   const fields: [keyof typeof site, string, string][] = [
-    ["whatsappNumber", "WhatsApp number (digits, with country code)", "255753242884"],
-    ["whatsappLabel", "Phone shown on site", "+255 753 242 884"],
+    ["whatsappNumber", "WhatsApp number (digits, with country code)", "255747539733"],
+    ["whatsappLabel", "Phone shown on site", "0747 539 733"],
     ["email", "Email", "nineaholidays@gmail.com"],
     ["instagramHandle", "Instagram handle", "@nineaholidays"],
     ["instagram", "Instagram link", "https://www.instagram.com/nineaholidays"],

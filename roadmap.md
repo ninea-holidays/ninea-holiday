@@ -1,5 +1,4 @@
 # Roadmap
 
-- [x] Add turtle tour photos to homepage gallery (photos copied into src/assets after build error; verified rendering in headless browser)
-- [x] Publish site — republished after photo fix; live at https://ninea-holiday-glow.lovable.app (HTTP 200)
-- [x] Walk through Instagram business account switch for auto feed (explanation delivered; optional next step: wire a live feed once account is business + connected)
+- [x] Change the displayed phone number to 0747 539 733 and WhatsApp bookings to 255747539733
+- [x] Test the public pages, booking form, contact details and admin sign-in guard; no errors found
